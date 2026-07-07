@@ -158,7 +158,7 @@ github.com/sony/gobreaker
 github.com/stretchr/testify/assert
 github.com/stretchr/testify/assert/yaml
 github.com/stretchr/testify/require
-# github.com/thalassa-cloud/client-go v0.33.1
+# github.com/thalassa-cloud/client-go v0.35.1
 ## explicit; go 1.25.0
 github.com/thalassa-cloud/client-go/audit
 github.com/thalassa-cloud/client-go/containerregistry
@@ -174,6 +174,7 @@ github.com/thalassa-cloud/client-go/objectstorage
 github.com/thalassa-cloud/client-go/observability/prometheus
 github.com/thalassa-cloud/client-go/pkg/base
 github.com/thalassa-cloud/client-go/pkg/client
+github.com/thalassa-cloud/client-go/projects
 github.com/thalassa-cloud/client-go/quicklaunch
 github.com/thalassa-cloud/client-go/quotas
 github.com/thalassa-cloud/client-go/secrets
@@ -191,10 +192,10 @@ go.yaml.in/yaml/v2
 # go.yaml.in/yaml/v3 v3.0.4
 ## explicit; go 1.16
 go.yaml.in/yaml/v3
-# golang.org/x/mod v0.33.0
-## explicit; go 1.24.0
+# golang.org/x/mod v0.36.0
+## explicit; go 1.25.0
 golang.org/x/mod/semver
-# golang.org/x/net v0.52.0
+# golang.org/x/net v0.56.0
 ## explicit; go 1.25.0
 golang.org/x/net/bpf
 golang.org/x/net/http/httpguts
@@ -218,15 +219,15 @@ golang.org/x/oauth2/internal
 # golang.org/x/sync v0.21.0
 ## explicit; go 1.25.0
 golang.org/x/sync/errgroup
-# golang.org/x/sys v0.42.0
+# golang.org/x/sys v0.46.0
 ## explicit; go 1.25.0
 golang.org/x/sys/plan9
 golang.org/x/sys/unix
 golang.org/x/sys/windows
-# golang.org/x/term v0.41.0
+# golang.org/x/term v0.44.0
 ## explicit; go 1.25.0
 golang.org/x/term
-# golang.org/x/text v0.35.0
+# golang.org/x/text v0.38.0
 ## explicit; go 1.25.0
 golang.org/x/text/secure/bidirule
 golang.org/x/text/transform
@@ -235,8 +236,8 @@ golang.org/x/text/unicode/norm
 # golang.org/x/time v0.15.0
 ## explicit; go 1.25.0
 golang.org/x/time/rate
-# golang.org/x/tools v0.42.0
-## explicit; go 1.24.0
+# golang.org/x/tools v0.45.0
+## explicit; go 1.25.0
 golang.org/x/tools/go/ast/edge
 golang.org/x/tools/go/ast/inspector
 golang.org/x/tools/go/gcexportdata
